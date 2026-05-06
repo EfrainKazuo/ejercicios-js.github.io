@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicios JavaScript</title>
+</head>
+<body>
+
+<h2>Resultados en consola y pantalla</h2>
+<div id="salida"></div>
+
+<script>
+
+// Función para mostar los resultados en el navegador y en consola
+
+function imprimir(texto) {
+    document.getElementById("salida").innerHTML += texto + "<br><br>";
+    console.log(texto);
+}
+
+// ejercicio 1
+let nombre = "Efrain";
+imprimir("1). Nombre: " + nombre);
+
+// ejercicio 2
+let a = 5, b = 3;
+imprimir("2). Suma: " + (a + b));
+
+// ejercicio 3
+let edad = 19;
+imprimir("3). Mi edad es: " + edad);
+
+// ejercicio 4
+let num = 100;
+let texto = num.toString();
+imprimir("4). Número como texto: " + texto);
+
+// ejercicio 5
+const PI = 3.1416;
+imprimir("5). Valor de PI: " + PI);
+
+// ejercicio 6
+let base = 10, altura = 5;
+let area = base * altura;
+imprimir("6). Área del rectángulo: " + area);
+
+// ejercicio 7
+let residuo = 10 % 3;
+imprimir("7). Residuo: " + residuo);
+
+// ejercicio 8
+let contador = 1;
+contador++;
+imprimir("8). Contador incrementado: " + contador);
+
+// ejercicio 9
+imprimir("9). a > b: " + (a > b));
+imprimir("   a < b: " + (a < b));
+imprimir("   a == b: " + (a == b));
+
+// ejercicio 10
+let numero = 16;
+if (numero > 10) {
+    imprimir("10). Es mayor que 10");
+}
+
+// ejercicio 11
+if (numero % 2 === 0) {
+    imprimir("11). Es par");
+} else {
+    imprimir("11). Es impar");
+}
+
+// ejercicio 12
+if (edad >= 18) {
+    imprimir("12). Es mayor de edad");
+}
+
+// ejercicio 13
+if (a > b) {
+    imprimir("13). a es mayor que b");
+} else {
+    imprimir("13). b es mayor o igual que a");
+}
+
+// ejercicio 14
+let nota = 10;
+if (nota >= 11) {
+    imprimir("14). Aprobado");
+} else {
+    imprimir("14). Desaprobado");
+}
+
+// ejercicio 15
+let dia = 3;
+switch (dia) {
+    case 1: imprimir("15). Lunes"); break;
+    case 2: imprimir("15). Martes"); break;
+    case 3: imprimir("15). Miércoles"); break;
+    case 4: imprimir("15). Jueves"); break;
+    case 5: imprimir("15). Viernes"); break;
+    case 6: imprimir("15). Sábado"); break;
+    case 7: imprimir("15). Domingo"); break;
+    default: imprimir("15). Día inválido");
+}
+
+// ejercicio 16
+let numeros = "";
+for (let i = 1; i <= 10; i++) {
+    numeros += i + " ";
+}
+imprimir("16). Números del 1 al 10: " + numeros);
+
+// ejercicio 17
+let suma = 0;
+for (let i = 1; i <= 100; i++) {
+    suma += i;
+}
+imprimir("17). Suma del 1 al 100: " + suma);
+
+// ejercicio 18
+let n = 5;
+imprimir("18). tabla del :" + n)
+for (let i = 1; i <= 10; i++) {
+    imprimir( n + " x " + i + " = " + (n * i));
+}
+
+// ejercicio 19
+let i = 10;
+let conteo = "";
+while (i >= 1) {
+    conteo += i + " ";
+    i--;
+}
+imprimir("19). Conteo del 10 al 1: " + conteo);
+
+// ejercicio 20
+let arreglo = [1, 2, 3, 4, 5];
+let lista = "";
+for (let elemento of arreglo) {
+    lista += elemento + " ";
+}
+imprimir("20). Arreglo: " + lista);
+
+</script>
+
+</body>
+</html>
